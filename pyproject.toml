@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpu-fragmentation-compaction-planner"
+version = "0.1.0"
+description = "Safe GPU memory-pool compaction planner with ownership, stream, IPC and recovery protocols"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["gpu_compaction*"]
